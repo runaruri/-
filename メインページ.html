@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="延岡市野田町のもみほぐしサロン「いえろーらいと」。肩こり・腰痛・全身疲労をほぐす施術30分2,500円〜。陰陽五行の宿命鑑定も。代表・児玉浩利が担当。">
+<title>延岡市のもみほぐし・宿命鑑定｜いえろーらいと</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+
+/* ============================================
+   TOP PAGE — Premium Redesign
+   ============================================ */
+
+/* ---- Typography Scale ---- */
+.tp-hero-title {
+  font-family: 'Shippori Mincho B1', serif;
+  font-size: clamp(1.75rem, 5.5vw, 3rem);
+  font-weight: 800;
+  line-height: 1.35;
+  color: var(--text);
+  letter-spacing: .02em;
+}
+.tp-section-title {
+  font-family: 'Shippori Mincho B1', serif;
+  font-size: clamp(1.3rem, 3.5vw, 1.9rem);
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--text);
+}
+.tp-body {
+  font-size: clamp(.875rem, 2vw, .9375rem);
+  line-height: 1.9;
+  color: var(--text-sub);
+}
+.tp-caption {
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: .12em;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+.tp-small {
+  font-size: .8rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+
+/* ---- Section spacing ---- */
+.tp-section {
+  padding-block: clamp(3.5rem, 9vw, 6rem);
+  padding-inline: clamp(1.25rem, 5vw, 2.5rem);
+}
+.tp-section-inner {
+  max-width: 880px;
+  margin-inline: auto;
+}
+.tp-section-header {
+  text-align: center;
+  margin-block-end: clamp(2rem, 5vw, 3rem);
+}
+.tp-section-header .tp-caption {
+  margin-block-end: .6rem;
+  display: block;
+}
+.tp-section-header .tp-section-title {
+  margin-block-end: .8rem;
+}
+.tp-section-header .tp-body {
+  max-width: 540px;
+  margin-inline: auto;
+}
+
+
+/* ---- Hero ---- */
+.hero {
+  position: relative;
+  padding-block-start: 56px; /* nav height */
+  background: var(--bg);
+}
+.hero-image-wrap {
+  position: relative;
+  width: 100%;
+  height: clamp(280px, 50vw, 520px);
+  overflow: hidden;
+}
+.hero-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  display: block;
+}
+.hero-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(250,248,244,0) 40%, rgba(250,248,244,.15) 100%);
+  pointer-events: none;
+}
+.hero-body {
+  padding: clamp(2rem, 5vw, 3.5rem) clamp(1.25rem, 5vw, 2.5rem);
+  max-width: 880px;
+  margin-inline: auto;
+}
+.hero-body .tp-caption {
+  margin-block-end: .8rem;
+  display: block;
+}
+.hero-body .tp-hero-title {
+  margin-block-end: 1rem;
+}
+.hero-body .tp-body {
+  max-width: 520px;
+  margin-block-end: 1.5rem;
+}
+.hero-person {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  margin-block-end: 2rem;
+}
+.hero-person-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  border: 2px solid var(--accent-light);
+  flex-shrink: 0;
+}
+.hero-person-info {
+  font-size: .82rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+.hero-person-info strong {
+  color: var(--text);
+  font-weight: 600;
+}
+.hero-cta-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-block-end: .8rem;
+}
+.hero-cta-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .4rem;
+  font-size: .9375rem;
+  font-weight: 700;
+  padding: .8rem 2rem;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background var(--dur) var(--ease);
+  white-space: nowrap;
+}
+.hero-cta-primary:hover {
+  background: var(--accent-hover);
+  color: #fff;
+}
+.hero-tel-link {
+  font-family: 'Shippori Mincho B1', serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: .02em;
+}
+.hero-tel-link:hover { color: var(--accent); }
+.hero-meta {
+  font-size: .78rem;
+  color: var(--text-muted);
+  margin-block-start: .3rem;
+}
+
+
+/* ---- Trust bar ---- */
+.trust-bar {
+  background: var(--text);
+  padding: 1rem clamp(1.25rem, 5vw, 2.5rem);
+}
+.trust-bar-inner {
+  max-width: 880px;
+  margin-inline: auto;
+  display: flex;
+  justify-content: center;
+  gap: .5rem 2.5rem;
+  flex-wrap: wrap;
+}
+.trust-bar-item {
+  font-size: .8rem;
+  color: rgba(255,255,255,.55);
+  white-space: nowrap;
+  letter-spacing: .02em;
+}
+.trust-bar-item strong {
+  color: var(--accent-light);
+  font-weight: 700;
+}
+
+
+/* ---- Services ---- */
+.svc-list {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1.5rem, 4vw, 2rem);
+}
+.svc-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1.5rem, 4vw, 2.5rem);
+  align-items: start;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+}
+.svc-item--dark {
+  background: var(--night-mid);
+  border-color: rgba(200,150,58,.15);
+}
+.svc-item-body {
+  display: flex;
+  flex-direction: column;
+}
+.svc-item-body .tp-caption {
+  margin-block-end: .4rem;
+}
+.svc-item--dark .tp-caption {
+  color: var(--gold);
+}
+.svc-item-name {
+  font-family: 'Shippori Mincho B1', serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+  font-weight: 700;
+  color: var(--text);
+  margin-block-end: .3rem;
+}
+.svc-item--dark .svc-item-name { color: #fff; }
+.svc-item-sub {
+  font-size: .78rem;
+  color: var(--text-muted);
+  margin-block-end: .8rem;
+}
+.svc-item--dark .svc-item-sub { color: rgba(255,255,255,.4); }
+.svc-item-desc {
+  font-size: .875rem;
+  line-height: 1.85;
+  color: var(--text-sub);
+  margin-block-end: 1.2rem;
+}
+.svc-item--dark .svc-item-desc { color: rgba(255,255,255,.6); }
+.svc-item-right {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.svc-item-right .btn {
+  align-self: flex-start;
+}
+
+.svc-prices {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.svc-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-block: .45rem;
+  border-bottom: 1px solid var(--border);
+  font-size: .875rem;
+}
+.svc-item--dark .svc-price-row {
+  border-color: rgba(255,255,255,.08);
+}
+.svc-price-row:last-child { border-bottom: none; }
+.svc-price-row dt {
+  color: var(--text-sub);
+  font-weight: 500;
+}
+.svc-item--dark .svc-price-row dt { color: rgba(255,255,255,.5); }
+.svc-price-row dd {
+  font-family: 'Shippori Mincho B1', serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text);
+}
+.svc-item--dark .svc-price-row dd { color: var(--gold-lt); }
+
+
+/* ---- Reviews ---- */
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.review-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: clamp(1.5rem, 4vw, 2rem);
+}
+.review-stars {
+  color: var(--accent);
+  font-size: .9rem;
+  letter-spacing: 2px;
+  margin-block-end: .8rem;
+}
+.review-text {
+  font-size: .875rem;
+  line-height: 1.9;
+  color: var(--text-sub);
+  margin-block-end: .8rem;
+}
+.review-meta {
+  font-size: .75rem;
+  color: var(--text-muted);
+}
+.reviews-score {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .6rem;
+  margin-block-end: .3rem;
+}
+.reviews-score-badge {
+  font-family: 'Shippori Mincho B1', serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+
+/* ---- Owner ---- */
+.owner-card {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: clamp(1.5rem, 4vw, 2.5rem);
+  align-items: start;
+}
+.owner-avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  border: 2.5px solid var(--accent-light);
+}
+.owner-name {
+  font-family: 'Shippori Mincho B1', serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-block-end: .4rem;
+}
+.owner-creds {
+  font-size: .78rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-block-end: 1rem;
+}
+.owner-quote {
+  font-size: .875rem;
+  line-height: 1.9;
+  color: var(--text-sub);
+  border-left: 2px solid var(--accent-light);
+  padding-inline-start: 1.2rem;
+  margin-block-end: 1.2rem;
+}
+
+
+/* ---- Access ---- */
+.access-section {
+  background: var(--text);
+  color: rgba(255,255,255,.8);
+  padding-block: clamp(3.5rem, 9vw, 6rem);
+  padding-inline: clamp(1.25rem, 5vw, 2.5rem);
+}
+.access-layout {
+  max-width: 880px;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: center;
+}
+.access-photo {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.access-info h2 {
+  font-family: 'Shippori Mincho B1', serif;
+  font-size: clamp(1.15rem, 2.5vw, 1.4rem);
+  font-weight: 700;
+  color: #fff;
+  margin-block-end: 1rem;
+}
+.access-info p {
+  font-size: .85rem;
+  line-height: 2;
+  color: rgba(255,255,255,.6);
+  margin-block-end: 1.5rem;
+}
+.access-info a.tel-link {
+  color: var(--accent-light);
+}
+.access-actions {
+  display: flex;
+  gap: .8rem;
+  flex-wrap: wrap;
+}
+.access-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: .875rem;
+  font-weight: 600;
+  padding: .65rem 1.4rem;
+  border-radius: 6px;
+  border: 1.5px solid rgba(255,255,255,.25);
+  color: #fff;
+  background: transparent;
+  cursor: pointer;
+  transition: all var(--dur) var(--ease);
+  white-space: nowrap;
+}
+.access-btn-outline:hover {
+  border-color: rgba(255,255,255,.5);
+  color: #fff;
+}
+
+
+/* ---- Closing CTA ---- */
+.closing {
+  text-align: center;
+  background: var(--bg-alt);
+}
+.closing .tp-section-title {
+  margin-block-end: .8rem;
+}
+.closing .tp-body {
+  max-width: 480px;
+  margin-inline: auto;
+  margin-block-end: 2rem;
+}
+.closing-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+.closing-tel {
+  font-family: 'Shippori Mincho B1', serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.closing-tel:hover { color: var(--accent); }
+.closing-hours {
+  margin-block-start: .8rem;
+  font-size: .78rem;
+  color: var(--text-muted);
+}
+
+
+/* ---- Mobile sticky CTA ---- */
+.mobile-sticky {
+  display: none;
+  position: fixed;
+  inset-block-end: 0;
+  inset-inline: 0;
+  z-index: 200;
+  background: rgba(250,248,244,.96);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid var(--border);
+  padding: .7rem 1.25rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+}
+.mobile-sticky-text {
+  font-size: .78rem;
+  color: var(--text-sub);
+  line-height: 1.4;
+}
+.mobile-sticky-text strong {
+  display: block;
+  font-size: .88rem;
+  color: var(--text);
+  font-weight: 700;
+}
+.mobile-sticky-actions {
+  display: flex;
+  gap: .5rem;
+  flex-shrink: 0;
+}
+
+
+/* ---- Responsive ---- */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .hero-image-wrap {
+    height: clamp(240px, 55vw, 360px);
+  }
+  .hero-body {
+    padding: 1.8rem clamp(1.25rem, 5vw, 2rem) 2.5rem;
+  }
+
+  .svc-item {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .owner-card {
+    grid-template-columns: 80px 1fr;
+    gap: 1.2rem;
+  }
+  .owner-avatar {
+    width: 80px;
+    height: 80px;
+  }
+
+  .access-layout {
+    grid-template-columns: 1fr;
+  }
+  .access-photo {
+    aspect-ratio: 16/9;
+  }
+
+  .mobile-sticky {
+    display: flex;
+  }
+  main {
+    padding-block-end: 68px;
+  }
+}
+
+/* Small phone */
+@media (max-width: 480px) {
+  .tp-hero-title {
+    font-size: clamp(1.5rem, 7vw, 2rem);
+  }
+  .hero-image-wrap {
+    height: clamp(200px, 60vw, 300px);
+  }
+  .hero-body {
+    padding: 1.5rem 1.25rem 2rem;
+  }
+  .hero-cta-primary {
+    width: 100%;
+    justify-content: center;
+  }
+  .hero-cta-group {
+    flex-direction: column;
+    align-items: stretch;
+    gap: .8rem;
+  }
+  .hero-tel-link {
+    text-align: center;
+  }
+
+  .trust-bar-inner {
+    flex-direction: column;
+    align-items: center;
+    gap: .35rem;
+  }
+
+  .closing-actions {
+    flex-direction: column;
+    gap: .8rem;
+  }
+  .closing .hero-cta-primary {
+    width: 100%;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<nav class="site-nav" role="navigation" aria-label="メインナビゲーション">
+  <a href="メインページ.html" class="nav-logo"><span class="nav-logo-dot" aria-hidden="true"></span>いえろーらいと</a>
+  <ul class="nav-links" role="list">
+    <li><a href="もみほぐし紹介.html">もみほぐし</a></li>
+    <li><a href="宿命鑑定.html">宿命鑑定</a></li>
+    <li><a href="代表紹介.html">代表紹介</a></li>
+    <li><a href="#access">アクセス</a></li>
+    <li><a href="https://airrsv.net/yellow-light/calendar" target="_blank" rel="noopener" class="nav-cta">予約する</a></li>
+  </ul>
+  <button class="nav-burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav-drawer"><span></span><span></span><span></span></button>
+</nav>
+<nav class="nav-drawer" id="nav-drawer" aria-label="モバイルナビ">
+  <a href="もみほぐし紹介.html">もみほぐし</a>
+  <a href="宿命鑑定.html">宿命鑑定</a>
+  <a href="代表紹介.html">代表紹介</a>
+  <a href="#access">アクセス</a>
+  <a href="https://airrsv.net/yellow-light/calendar" target="_blank" rel="noopener" class="btn btn-primary" style="margin-block-start:.5rem;">予約する</a>
+</nav>
+
+<main>
+
+<!-- ① Hero — フルワイド画像 + 大きなコピー -->
+<section class="hero">
+  <div class="hero-image-wrap">
+    <img src="施術室の写真.jpg" alt="いえろーらいと 施術室 — 落ち着いた空間で施術を行います" loading="eager">
+    <div class="hero-image-overlay"></div>
+  </div>
+  <div class="hero-body">
+    <span class="tp-caption">延岡市野田町のもみほぐしサロン</span>
+    <h1 class="tp-hero-title">肩こり・腰痛を、<br>根本からほぐす。</h1>
+    <p class="tp-body">筋弛緩法・筋膜リリースで体の深部にアプローチ。<br>陰陽五行の宿命鑑定で、心の方向性も見つかります。</p>
+    <div class="hero-person">
+      <img src="代表の写真.png" alt="児玉浩利" class="hero-person-avatar">
+      <p class="hero-person-info">代表 <strong>児玉 浩利</strong>が<br>すべての施術を担当します</p>
+    </div>
+    <div class="hero-cta-group">
+      <a href="https://airrsv.net/yellow-light/calendar" target="_blank" rel="noopener" class="hero-cta-primary">予約する</a>
+      <a href="tel:09071698065" class="hero-tel-link">090-7169-8065</a>
+    </div>
+    <p class="hero-meta">30分 ¥2,500〜 ／ 水曜定休 ／ 10:00〜20:00</p>
+  </div>
+</section>
+
+<!-- Trust bar -->
+<div class="trust-bar">
+  <div class="trust-bar-inner">
+    <span class="trust-bar-item"><strong>Google ★ 5.0</strong></span>
+    <span class="trust-bar-item"><strong>5つの資格</strong>取得</span>
+    <span class="trust-bar-item"><strong>30分 ¥2,500〜</strong>の明朗料金</span>
+    <span class="trust-bar-item"><strong>駐車場あり</strong></span>
+  </div>
+</div>
+
+<!-- ② Services -->
+<section class="tp-section" style="background:var(--bg-alt);">
+  <div class="tp-section-inner">
+    <div class="tp-section-header">
+      <span class="tp-caption">Services</span>
+      <h2 class="tp-section-title">サービス</h2>
+      <p class="tp-body">体のほぐしと心の鑑定。<br>どちらか一方でも、組み合わせでもご利用いただけます。</p>
+    </div>
+
+    <div class="svc-list">
+
+      <!-- もみほぐし -->
+      <article class="svc-item reveal">
+        <div class="svc-item-body">
+          <span class="tp-caption">Relaxation</span>
+          <h3 class="svc-item-name">もみほぐし</h3>
+          <p class="svc-item-sub">筋弛緩法・筋膜リリース・ピンポイント指圧</p>
+          <p class="svc-item-desc">肩こり・腰痛・全身疲労をピンポイントでほぐします。「ツボにしっかり入る」とGoogle口コミで好評をいただいています。</p>
+        </div>
+        <div class="svc-item-right">
+          <dl class="svc-prices">
+            <div class="svc-price-row"><dt>30分</dt><dd>¥2,500</dd></div>
+            <div class="svc-price-row"><dt>60分</dt><dd>¥4,000</dd></div>
+            <div class="svc-price-row"><dt>90分</dt><dd>¥5,500</dd></div>
+          </dl>
+          <a href="もみほぐし紹介.html" class="btn btn-outline">詳細を見る</a>
+        </div>
+      </article>
+
+      <!-- 宿命鑑定 -->
+      <article class="svc-item svc-item--dark reveal">
+        <div class="svc-item-body">
+          <span class="tp-caption">Fortune Reading</span>
+          <h3 class="svc-item-name">宿命鑑定</h3>
+          <p class="svc-item-sub">陰陽五行</p>
+          <p class="svc-item-desc">生年月日から「人生のスケジュール」を読み解きます。運気の流れ・相性・仕事や恋愛のタイミングなど。</p>
+        </div>
+        <div class="svc-item-right">
+          <dl class="svc-prices">
+            <div class="svc-price-row"><dt>2時間</dt><dd>¥10,000</dd></div>
+          </dl>
+          <a href="宿命鑑定.html" class="btn btn-gold">詳細を見る</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ③ Reviews -->
+<section class="tp-section">
+  <div class="tp-section-inner">
+    <div class="tp-section-header">
+      <span class="tp-caption">Voice</span>
+      <h2 class="tp-section-title">お客様の声</h2>
+      <div class="reviews-score">
+        <span class="reviews-score-badge">Google ★ 5.0</span>
+      </div>
+    </div>
+
+    <div class="reviews-list">
+      <blockquote class="review-card reveal">
+        <div class="review-stars" aria-label="5つ星">★★★★★</div>
+        <p class="review-text">自分の要望通りにピンポイントで指圧マッサージしていただき、ツボにしっかり入りコリがほぐれ身体全体かなり楽になりました。接客も口コミ以上の良さでした。また延岡に来た際は予約したいと思います。</p>
+        <p class="review-meta">出張でご来店のお客様 — Google マップより</p>
+      </blockquote>
+      <blockquote class="review-card reveal">
+        <div class="review-stars" aria-label="5つ星">★★★★★</div>
+        <p class="review-text">お人柄も腕前も素晴らしかったです。お話も凄く和んで、心も体も霧が晴れたようにスッキリしました。また利用させていただきたいです。</p>
+        <p class="review-meta">リピーターのお客様 — Google マップより</p>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ④ Owner -->
+<section class="tp-section" style="background:var(--bg-alt);">
+  <div class="tp-section-inner">
+    <div class="tp-section-header">
+      <span class="tp-caption">About</span>
+      <h2 class="tp-section-title">担当者紹介</h2>
+    </div>
+    <div class="owner-card reveal">
+      <img src="代表の写真.png" alt="児玉浩利" class="owner-avatar" loading="lazy">
+      <div>
+        <h3 class="owner-name">児玉 浩利</h3>
+        <p class="owner-creds">リラクゼーションセラピスト2級 ／ 姿勢調整師・姿勢科学士 ／ 陰陽五行 宿命鑑定師</p>
+        <blockquote class="owner-quote">「直す」より「癒す」——その言葉に気づいたとき、はじめてお客様がついてくれました。体のほぐしと宿命鑑定、両面から多くの方々に向き合っています。</blockquote>
+        <a href="代表紹介.html" class="btn btn-ghost">もっと詳しく →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ⑤ Access -->
+<section class="access-section" id="access">
+  <div class="access-layout">
+    <img src="お店の外観.jpg" alt="いえろーらいと 外観" class="access-photo" loading="lazy">
+    <div class="access-info">
+      <h2>アクセス</h2>
+      <p>
+        もみほぐし いえろーらいと<br>
+        〒882-0801 宮崎県延岡市野田町1843-3<br>
+        TEL <a href="tel:09071698065" class="tel-link">090-7169-8065</a><br>
+        月〜火・木〜日 10:00〜20:00 ／ 水曜定休<br>
+        駐車場あり
+      </p>
+      <div class="access-actions">
+        <a href="https://maps.google.com/?q=宮崎県延岡市野田町1843-3" target="_blank" rel="noopener" class="access-btn-outline">地図を開く</a>
+        <a href="https://airrsv.net/yellow-light/calendar" target="_blank" rel="noopener" class="hero-cta-primary">予約する</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ⑥ Closing CTA -->
+<section class="tp-section closing">
+  <div class="tp-section-inner">
+    <h2 class="tp-section-title">まずはお気軽にご相談ください</h2>
+    <p class="tp-body">肩こり・腰痛のお悩みから、宿命鑑定のご相談まで。<br>お電話またはオンライン予約からどうぞ。</p>
+    <div class="closing-actions">
+      <a href="https://airrsv.net/yellow-light/calendar" target="_blank" rel="noopener" class="hero-cta-primary">予約する</a>
+      <a href="tel:09071698065" class="closing-tel">090-7169-8065</a>
+    </div>
+    <p class="closing-hours">30分 ¥2,500〜 ／ 水曜定休 ／ 10:00〜20:00</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span class="footer-logo"><span class="nav-logo-dot"></span>いえろーらいと</span>
+    <nav class="footer-links" aria-label="フッターナビ">
+      <a href="もみほぐし紹介.html">もみほぐし</a>
+      <a href="宿命鑑定.html">宿命鑑定</a>
+      <a href="代表紹介.html">代表紹介</a>
+      <a href="#access">アクセス</a>
+    </nav>
+    <p class="footer-info">〒882-0801 宮崎県延岡市野田町1843-3　TEL 090-7169-8065<br>月〜火・木〜日 10:00〜20:00　水曜定休</p>
+    <p class="footer-copy">&copy; 2024 もみほぐし いえろーらいと</p>
+  </div>
+</footer>
+
+<!-- Mobile sticky CTA -->
+<div class="mobile-sticky" role="complementary" aria-label="予約・電話">
+  <div class="mobile-sticky-text">
+    <strong>30分 ¥2,500〜</strong>
+    水曜定休 / 10:00〜20:00
+  </div>
+  <div class="mobile-sticky-actions">
+    <a href="tel:09071698065" class="btn btn-outline" style="padding:.5rem .9rem;font-size:.78rem;">電話</a>
+    <a href="https://airrsv.net/yellow-light/calendar" target="_blank" rel="noopener" class="btn btn-primary" style="padding:.5rem 1rem;font-size:.78rem;">予約する</a>
+  </div>
+</div>
+
+<script>
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+  });
+}, { threshold: .1 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+const burger = document.querySelector('.nav-burger');
+const drawer = document.querySelector('.nav-drawer');
+burger.addEventListener('click', () => {
+  const open = burger.getAttribute('aria-expanded') === 'true';
+  burger.setAttribute('aria-expanded', String(!open));
+  drawer.classList.toggle('open', !open);
+  document.body.style.overflow = open ? '' : 'hidden';
+});
+drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  burger.setAttribute('aria-expanded', 'false');
+  drawer.classList.remove('open');
+  document.body.style.overflow = '';
+}));
+</script>
+</body>
+</html>
